@@ -1,0 +1,1 @@
+{"version":"0.2.0","configurations":[{"name":"StudyMate","request":"launch","type":"dart","program":"lib/main.dart"},{"name":"StudyMate (release)","request":"launch","type":"dart","flutterMode":"release","program":"lib/main.dart"}]}

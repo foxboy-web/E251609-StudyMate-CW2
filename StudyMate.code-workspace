@@ -1,0 +1,5 @@
+{
+  "folders": [{"name":"Flutter app","path":"app"},{"name":"REST backend","path":"backend"},{"name":"Guides","path":"docs"}],
+  "settings": {"dart.lineLength": 80},
+  "extensions": {"recommendations": ["Dart-Code.flutter","Dart-Code.dart-code","ms-python.python"]}
+}

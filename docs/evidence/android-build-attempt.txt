@@ -1,0 +1,5 @@
+Command: flutter build apk --release --no-pub
+Environment: Flutter 3.38.1, Linux host; 29 November 2026.
+Result: failed before native compilation.
+[!] No Android SDK found. Try setting the ANDROID_HOME environment variable.
+No APK was produced. Follow docs/WINDOWS_AND_APK.md to build on an Android SDK-equipped machine.

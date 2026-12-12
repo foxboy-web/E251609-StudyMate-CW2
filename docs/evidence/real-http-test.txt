@@ -1,0 +1,3 @@
+00:00 +0: loading /workspace/scratch/717b150fda5d/studymate/app/integration_host/rest_roundtrip_test.dart
+00:00 +0: Two SQLite clients perform CRUD, offline queueing and conflict resolution over real HTTP
+00:00 +1: All tests passed!

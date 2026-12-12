@@ -1,0 +1,15 @@
+**/.dart_tool/
+**/build/
+**/.flutter-plugins*
+**/.idea/
+**/local.properties
+**/key.properties
+**/*.jks
+**/*.keystore
+**/__pycache__/
+**/.venv/
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/.DS_Store
+**/.env

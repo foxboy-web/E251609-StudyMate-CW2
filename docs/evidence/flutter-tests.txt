@@ -1,0 +1,27 @@
+00:00 +0: loading /workspace/scratch/717b150fda5d/studymate/app/test/api_test.dart
+00:00 +0: /workspace/scratch/717b150fda5d/studymate/app/test/api_test.dart: Create sends bearer token and stable idempotency key
+00:00 +1: /workspace/scratch/717b150fda5d/studymate/app/test/api_test.dart: Update and delete carry optimistic version precondition
+00:00 +2: /workspace/scratch/717b150fda5d/studymate/app/test/api_test.dart: Server conflict preserves the current remote copy
+00:00 +3: /workspace/scratch/717b150fda5d/studymate/app/test/api_test.dart: Invalid JSON and authentication failures are explicit
+00:00 +4: /workspace/scratch/717b150fda5d/studymate/app/test/api_test.dart: Changefeed sends cursor and parses tombstones
+00:00 +5: /workspace/scratch/717b150fda5d/studymate/app/test/sync_test.dart: Offline save and queued mutation survive reopening SQLite
+00:00 +6: /workspace/scratch/717b150fda5d/studymate/app/test/sync_test.dart: Unavailable API preserves pending work
+00:00 +7: /workspace/scratch/717b150fda5d/studymate/app/test/sync_test.dart: Sync creates once and acknowledges pending changes
+00:00 +8: /workspace/scratch/717b150fda5d/studymate/app/test/sync_test.dart: Lost successful response retries idempotently without a conflict
+00:00 +9: /workspace/scratch/717b150fda5d/studymate/app/test/sync_test.dart: Concurrent server edit retains local payload and creates a conflict
+00:00 +10: /workspace/scratch/717b150fda5d/studymate/app/test/sync_test.dart: Choosing the server copy clears the conflict
+00:00 +11: /workspace/scratch/717b150fda5d/studymate/app/test/sync_test.dart: Choosing the device copy rebases and updates the current server version
+00:00 +12: /workspace/scratch/717b150fda5d/studymate/app/test/sync_test.dart: Remote deletion is pulled as a tombstone
+00:00 +13: /workspace/scratch/717b150fda5d/studymate/app/test/sync_test.dart: An offline deletion stays queued through restart and then reaches the server
+00:00 +14: /workspace/scratch/717b150fda5d/studymate/app/test/sync_test.dart: Stale editor cannot overwrite a newer local revision
+00:00 +15: /workspace/scratch/717b150fda5d/studymate/app/test/widget_test.dart: All six screens render at phone width with sample data
+00:00 +16: /workspace/scratch/717b150fda5d/studymate/app/test/widget_test.dart: All six screens render at phone width with sample data
+00:00 +17: /workspace/scratch/717b150fda5d/studymate/app/test/widget_test.dart: All six screens render at phone width with sample data
+00:00 +18: /workspace/scratch/717b150fda5d/studymate/app/test/widget_test.dart: All six screens render at phone width with sample data
+00:00 +19: /workspace/scratch/717b150fda5d/studymate/app/test/widget_test.dart: All six screens render at phone width with sample data
+00:03 +20: /workspace/scratch/717b150fda5d/studymate/app/test/widget_test.dart: Create a task offline, edit it and delete it through the UI
+00:05 +21: /workspace/scratch/717b150fda5d/studymate/app/test/widget_test.dart: Flashcard review reveals answer then reschedules locally
+00:05 +22: /workspace/scratch/717b150fda5d/studymate/app/test/widget_test.dart: Empty title cannot be saved and draft can be discarded
+00:06 +23: /workspace/scratch/717b150fda5d/studymate/app/test/widget_test.dart: Subject, card, planner and session forms save valid records
+00:08 +24: /workspace/scratch/717b150fda5d/studymate/app/test/widget_test.dart: Small phone with larger text keeps six screens usable
+00:09 +25: All tests passed!
